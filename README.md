@@ -85,14 +85,6 @@ Developing a scaled autonomous vehicle using an Ackermann steering architecture.
 
 ---
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Paarth888&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Paarth888&layout=compact&theme=transparent&hide_border=true)
-
----
-
 ## Let's Connect
 
 I'm always interested in learning, collaborating on interesting projects and connecting with people who enjoy building things.
