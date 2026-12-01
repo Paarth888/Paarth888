@@ -90,8 +90,8 @@ Developing a scaled autonomous vehicle using an Ackermann steering architecture.
 I'm always interested in learning, collaborating on interesting projects and connecting with people who enjoy building things.
 
 - **GitHub:** [@Paarth888](https://github.com/Paarth888)
-- **LinkedIn:** Add your LinkedIn profile
-- **Email:** Add your professional email
+- **LinkedIn:** [Add your LinkedIn profile](https://www.linkedin.com/in/paarth-singhal-680696368/)
+- **Email:** paarthsinghal3@gmail.com
 
 ---
 
@@ -99,7 +99,6 @@ I'm always interested in learning, collaborating on interesting projects and con
 
 When I'm not working on projects, you'll probably find me listening to music, singing or watching anime.
 
-*Stay curious. Keep building. Never stop experimenting.*
 
 
 <!--
